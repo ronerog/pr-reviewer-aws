@@ -1,0 +1,7 @@
+region            = "us-east-1"
+environment       = "prod"
+github_repository = "ronerog/pr-reviewer-aws"
+
+# Smallest thing that holds two pods. Scale up before you need to.
+node_instance_types = ["t3.medium"]
+node_desired_size   = 2

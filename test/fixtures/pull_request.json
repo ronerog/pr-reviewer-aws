@@ -1,0 +1,14 @@
+{
+  "action": "opened",
+  "number": 42,
+  "pull_request": {
+    "title": "Fix the off-by-one in sum()",
+    "body": "Starts the accumulator at 0 again.",
+    "draft": false,
+    "user": { "login": "ronerog", "type": "User" }
+  },
+  "repository": {
+    "name": "pr-reviewer-aws",
+    "owner": { "login": "ronerog" }
+  }
+}
